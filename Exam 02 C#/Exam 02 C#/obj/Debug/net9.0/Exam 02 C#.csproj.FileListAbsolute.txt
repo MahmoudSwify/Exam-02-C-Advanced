@@ -1,0 +1,14 @@
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\bin\Debug\net9.0\Exam 02 C#.exe
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\bin\Debug\net9.0\Exam 02 C#.deps.json
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\bin\Debug\net9.0\Exam 02 C#.runtimeconfig.json
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\bin\Debug\net9.0\Exam 02 C#.dll
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\bin\Debug\net9.0\Exam 02 C#.pdb
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\obj\Debug\net9.0\Exam 02 C#.GeneratedMSBuildEditorConfig.editorconfig
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\obj\Debug\net9.0\Exam 02 C#.AssemblyInfoInputs.cache
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\obj\Debug\net9.0\Exam 02 C#.AssemblyInfo.cs
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\obj\Debug\net9.0\Exam 02 C#.csproj.CoreCompileInputs.cache
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\obj\Debug\net9.0\Exam 02 C#.dll
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\obj\Debug\net9.0\refint\Exam 02 C#.dll
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\obj\Debug\net9.0\Exam 02 C#.pdb
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\obj\Debug\net9.0\Exam 02 C#.genruntimeconfig.cache
+H:\Mahmoud project\Exam 02 C#\Exam 02 C#\obj\Debug\net9.0\ref\Exam 02 C#.dll
